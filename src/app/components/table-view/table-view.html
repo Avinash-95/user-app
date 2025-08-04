@@ -1,0 +1,18 @@
+<table border="1">
+  <thead>
+    <tr>
+      <th *ngFor="let header of headers">{{ header }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let row of data" (click)="onRowClick(row)">
+      <td
+        *ngFor="let header of headers"
+        contenteditable="true"
+        (input)="onCellEdit(row, header, $event)"
+      >
+        {{ row[header] }}
+      </td>
+    </tr>
+  </tbody>
+</table>

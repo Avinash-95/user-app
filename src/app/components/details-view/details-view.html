@@ -1,0 +1,6 @@
+<div *ngIf="rowData">
+  <h3>Details</h3>
+  <div *ngFor="let key of objectKeys(rowData)">
+    <strong>{{ key }}:</strong> {{ rowData[key] }}
+  </div>
+</div>
